@@ -1,10 +1,10 @@
 {
-  "serverName": "Fill server name here",
-  "serverIp": "example.com",
-  "bedrockPort": 19132,
+  "serverName": "GRIEF SMP",
+  "serverIp": "play.griefsmp.net:25566",
+  "bedrockPort": 25566,
   "bedrockPlayersCanJoin": true, 
   "discordLink": "https://discord.gg/S763GafZPR",
-  "logoPath": "logo.jpg",
+  "logoPath": "Screenshot 2026-12-14 155959.png",
   "defaultColour": "red",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
